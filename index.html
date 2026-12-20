@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore premium smartphones at MOBIX. Discover Apple, Samsung, OnePlus, Google Pixel and Nothing phones.">
+    <title>MOBIX | Premium Smartphone Store</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">MO<span>BIX.</span></a>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Smartphones</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="cart-button" id="cartButton">🛒 <span id="cartCount">0</span></button>
+        <a href="#products" class="nav-cta">Shop Now ↗</a>
+    </div>
+
+    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <div class="badge">✦ PREMIUM TECHNOLOGY STORE</div>
+
+        <h1>Find Your<br>Next <span>Upgrade.</span></h1>
+
+        <p>
+            Discover the latest smartphones, powerful performance,
+            stunning cameras and technology designed for your lifestyle.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#products" class="primary-button">Explore Smartphones ↗</a>
+            <a href="#about" class="secondary-button">Discover MOBIX</a>
+        </div>
+
+        <div class="hero-stats">
+            <div><strong>Premium</strong><small>Phone Collection</small></div>
+            <div><strong>Latest</strong><small>Technology</small></div>
+            <div><strong>Smart</strong><small>Shopping</small></div>
+        </div>
+    </div>
+
+    <div class="hero-art">
+        <div class="hero-orbit"></div>
+        <div class="hero-orbit orbit-two"></div>
+
+        <div class="hero-phone">
+            <div class="hero-camera"></div>
+            <div class="hero-screen-glow"></div>
+            <span>M</span>
+        </div>
+
+        <div class="hero-floating floating-one">✦ Premium Design</div>
+        <div class="hero-floating floating-two">⚡ Next-Level Performance</div>
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features">
+    <div>✦ Premium Smartphones</div>
+    <div>◈ Latest Technology</div>
+    <div>⚡ Performance Focused</div>
+    <div>◎ Customer Support</div>
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="products section" id="products">
+
+    <div class="section-heading">
+        <div>
+            <div class="badge">THE COLLECTION</div>
+            <h2>Explore Our <span>Smartphones.</span></h2>
+            <p>Find the smartphone that matches your world.</p>
+        </div>
+    </div>
+
+    <div class="shop-controls">
+
+        <input type="search" id="searchInput" placeholder="Search smartphones...">
+
+        <div class="filters" id="filters">
+            <button class="filter active" data-brand="All">All</button>
+            <button class="filter" data-brand="Apple">Apple</button>
+            <button class="filter" data-brand="Samsung">Samsung</button>
+            <button class="filter" data-brand="OnePlus">OnePlus</button>
+            <button class="filter" data-brand="Google">Google</button>
+            <button class="filter" data-brand="Nothing">Nothing</button>
+        </div>
+
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+</section>
+
+
+<!-- PROMO -->
+
+<section class="promo section">
+    <div class="promo-content">
+        <div class="badge">THE MOBIX EXPERIENCE</div>
+        <h2>Technology<br><span>Without Limits.</span></h2>
+        <p>
+            From powerful flagship smartphones to everyday essentials,
+            discover technology that keeps you ahead.
+        </p>
+        <a href="#products" class="primary-button">Explore Collection ↗</a>
+    </div>
+
+    <div class="promo-art">
+        <div class="promo-circle"></div>
+        <div class="promo-text">M</div>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about section" id="about">
+    <div class="badge">ABOUT MOBIX</div>
+    <h2>More Than Just A <span>Phone Store.</span></h2>
+
+    <p>
+        MOBIX is a premium smartphone store concept focused on
+        modern technology, stylish devices and a simple shopping
+        experience. Discover devices, compare specifications
+        and find your next upgrade.
+    </p>
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact section" id="contact">
+    <div class="badge">LET'S CONNECT</div>
+    <h2>Your Next Upgrade<br>Starts <span>Here.</span></h2>
+    <p>Need help choosing a smartphone? Contact our team.</p>
+    <a href="https://wa.me/910000000000" class="primary-button" target="_blank" rel="noopener">
+        Contact on WhatsApp ↗
+    </a>
+</section>
+
+</main>
+
+
+<!-- PRODUCT DETAILS MODAL -->
+
+<div class="modal" id="productModal">
+    <div class="modal-box">
+        <button class="close-modal" id="closeModal">×</button>
+        <div id="modalContent"></
